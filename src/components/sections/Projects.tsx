@@ -61,7 +61,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 
         <div className="ml-3 flex-1 rounded-md border border-border/30 bg-background/40 px-3 py-0.5">
           <span className="font-mono text-[0.6rem] text-muted-foreground/50">
-            {project.liveDemo || "localhost:3000"}
+            {project.liveDemo || "Live Preview"}
           </span>
         </div>
       </div>
